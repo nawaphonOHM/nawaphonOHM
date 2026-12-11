@@ -1,4 +1,6 @@
-## Hi there 👋
+<div align="center">
+<h3>Give Me An Idea</h3>  
+</div>
 
 <!--
 **nawaphonOHM/nawaphonOHM** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
